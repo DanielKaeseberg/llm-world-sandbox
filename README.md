@@ -1,4 +1,4 @@
-# Weight-Based Episodic Memory: Multi-Agent Continual-Learning LoRA Simulation
+# LLM World Sandbox
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Custom_Loop-EE4C2C?style=flat&logo=pytorch&logoColor=white)
