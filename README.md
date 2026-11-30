@@ -58,7 +58,7 @@
 
 ### Live Simulation Walkthrough
 
-[![Watch the Demo]()](https://github.com/user-attachments/assets/a9cc3e1c-e38e-4085-b3bf-bc1c5d617a7c)
+https://github.com/user-attachments/assets/d2511f5e-6643-459d-96a1-dee19903cccb
 
 *Video 1: Demonstrating running the program on Google Colab, demonstrating empty-context wake-up recall, decoupled speech/action turns, and post-sleep weight updates.*
 
