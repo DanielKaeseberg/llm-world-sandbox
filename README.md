@@ -56,31 +56,6 @@
 
 ## Process Visuals & Demos
 
-### System Architecture Schematic
-
-```mermaid
-flowchart LR
-    subgraph Waking["Waking Phase (10 Ticks / Day)"]
-        W["Deterministic World Engine<br/>(6 Rooms, Items, Fixtures, Stone Golem)"]
-        S["Observation + Fog-of-War"]
-        M["Frozen Qwen3.5-9B Base<br/>+ Active Agent LoRA"]
-        D["Schema-Forced JSON Decoder<br/>(thought, say, action, arg)"]
-        W --> S --> M --> D --> W
-    end
-
-    subgraph Sleep["Sleep Consolidation (Context Wiped)"]
-        P1A["Phase 1A: World Model<br/>(EVENTS-only NLL)"]
-        P1B["Phase 1B: Episodic Reflection<br/>(Multi-Day Replay + Anchors)"]
-        LP["Intrinsic Motivation<br/>(2-Step Learning Progress)"]
-        P2["Phase 2: Policy Update<br/>(Reward Weighting + Field UL)"]
-        P1A <--> P1B --> LP --> P2
-    end
-
-    D -- "Daily Telemetry + Pre-Sleep Surprise" --> P1A
-    P2 -- "Updated Per-Agent LoRA (~20ms Swap)" --> M
-```
-*Figure 1: End-to-end Waking–Sleep continual-learning loop. One frozen 9B base model serves multiple agents by swapping per-agent LoRA adapters between CPU RAM and GPU VRAM.*
-
 ### Live Simulation Walkthrough
 
 [![Watch the Demo]()](https://github.com/user-attachments/assets/a9cc3e1c-e38e-4085-b3bf-bc1c5d617a7c)
